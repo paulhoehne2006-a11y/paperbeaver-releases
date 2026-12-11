@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kostenloser PDF-Scanner ohne Abo (Offline-OCR, GiroCode, Paperless-ngx) – Paperbeaver</title>
+<meta name="description" content="Paperbeaver ist der kostenlose Android-Dokumentenscanner ohne Abo und ohne Werbung: Offline-OCR direkt auf dem Handy, IBAN- &amp; SEPA-GiroCode-Erkennung, Upload zu Paperless-ngx, Nextcloud/WebDAV, Google Drive oder OneDrive.">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="canonical" href="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/pdf-scanner-ohne-abo/">
+<link rel="alternate" hreflang="de" href="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/pdf-scanner-ohne-abo/">
+<link rel="alternate" hreflang="en" href="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/en/free-pdf-scanner/">
+<link rel="alternate" hreflang="x-default" href="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/en/free-pdf-scanner/">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-64.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Paperbeaver">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Kostenloser PDF-Scanner ohne Abo – Offline-OCR, GiroCode &amp; eigene Cloud">
+<meta property="og:description" content="Die werbefreie CamScanner- &amp; Adobe-Scan-Alternative für Android: durchsuchbare PDFs lokal auf dem Gerät, Rechnungserkennung &amp; direkter Upload zu Paperless-ngx, Nextcloud oder Drive.">
+<meta property="og:image" content="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/assets/og-image.jpg">
+<meta property="og:url" content="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/pdf-scanner-ohne-abo/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Paperbeaver", "item": "https://paulhoehne2006-a11y.github.io/paperbeaver-releases/"},
+        {"@type": "ListItem", "position": 2, "name": "Kostenloser PDF-Scanner ohne Abo", "item": "https://paulhoehne2006-a11y.github.io/paperbeaver-releases/pdf-scanner-ohne-abo/"}
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Paperbeaver",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "Android 8.0+, Windows 10, Windows 11",
+      "url": "https://paulhoehne2006-a11y.github.io/paperbeaver-releases/",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+      "author": {"@type": "Person", "name": "Paul Höhne"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Fügt Paperbeaver Wasserzeichen in gescannte PDFs ein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Alle Scans sind komplett kostenlos, werbefrei und ohne Wasserzeichen – inklusive lokalem Offline-OCR für durchsuchbare PDFs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Werden meine Dokumente zur Texterkennung auf fremde Server hochgeladen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Die Texterkennung (OCR) sowie die Erkennung von Betrag, IBAN, Fälligkeit und SEPA-GiroCode laufen direkt offline auf deinem Smartphone. Es gibt keinen Paperbeaver-Server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Unterstützt Paperbeaver Paperless-ngx und Nextcloud?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Paperbeaver bietet einen nativen Paperless-ngx-API-Upload inklusive automatischem Tag-Matching sowie WebDAV (Nextcloud, Synology, QNAP), Google Drive, OneDrive und lokale Ordner."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="../">
+      <img src="../assets/icon-256.png" alt="" width="32" height="32">
+      <span>Paperbeaver</span>
+    </a>
+    <nav aria-label="Navigation">
+      <a href="../#funktionen">Funktionen</a>
+      <a href="../goodnotes-alternative/" class="opt">GoodNotes-Alternative</a>
+      <a href="#downloads">Herunterladen</a>
+      <a href="../en/free-pdf-scanner/" class="lang" lang="en" hreflang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="intro compact">
+    <div class="wrap">
+      <nav class="crumb" aria-label="Breadcrumb"><a href="../">Paperbeaver</a> / Kostenloser PDF-Scanner ohne Abo</nav>
+      <div class="text">
+        <p class="kicker">Android-Dokumentenscanner · 0 € · Offline-OCR · eigene Cloud</p>
+        <h1>Dokumente scannen ohne Abo, ohne Wasserzeichen und ohne fremde Server.</h1>
+        <p class="lead">Paperbeaver macht aus Briefen, Quittungen und Rechnungen direkt auf deinem Handy durchsuchbare PDFs – liest Betrag, IBAN &amp; GiroCode aus und lädt direkt in deine eigene Cloud oder zu Paperless-ngx.</p>
+        <div class="actions">
+          <a class="button solid" data-dl="android" href="https://github.com/paulhoehne2006-a11y/paperbeaver-releases/releases">Für Android laden</a>
+          <a class="button line" data-dl="windows" href="https://github.com/paulhoehne2006-a11y/paperbeaver-releases/releases">Windows-Begleitapp</a>
+        </div>
+        <p class="small">0 € dauerhaft · keine Werbung · kein Konto · kein Tracking · 100 % lokales OCR.</p>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="label">Vergleich</div>
+      <h2>Paperbeaver vs. CamScanner &amp; Adobe Scan</h2>
+      <p class="sub">Viele bekannte Scanner-Apps sperren grundlegende Funktionen wie Texterkennung, saubere PDFs oder Cloud-Sync hinter monatlichen Abos oder laden Scans auf eigene Server hoch.</p>
+
+      <div class="table-wrap">
+        <table class="cmp">
+          <thead>
+            <tr>
+              <th>Funktion</th>
+              <th class="hl">Paperbeaver</th>
+              <th>CamScanner</th>
+              <th>Adobe Scan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Preis &amp; Werbung</td>
+              <td class="hl"><span class="yes">0 € · komplett werbefrei</span></td>
+              <td>Werbung / Abo (~50–70 €/Jahr)</td>
+              <td>Abo für Premium-Funktionen</td>
+            </tr>
+            <tr>
+              <td>Wasserzeichen auf PDFs</td>
+              <td class="hl"><span class="yes">Keine</span></td>
+              <td><span class="no">In der Gratis-Version</span></td>
+              <td>Keine</td>
+            </tr>
+            <tr>
+              <td>Offline-OCR direkt auf dem Gerät</td>
+              <td class="hl"><span class="yes">Ja, komplett lokal</span></td>
+              <td>Server-/Abo-gebunden</td>
+              <td>Über Adobe Document Cloud</td>
+            </tr>
+            <tr>
+              <td>Konto erforderlich</td>
+              <td class="hl"><span class="yes">Nein</span></td>
+              <td><span class="no">Ja</span></td>
+              <td><span class="no">Adobe-ID Pflicht</span></td>
+            </tr>
+            <tr>
+              <td>SEPA-GiroCode, IBAN &amp; Fälligkeits-Erinnerung</td>
+              <td class="hl"><span class="yes">Ja, eingebaut</span></td>
+              <td><span class="no">Nein</span></td>
+              <td><span class="no">Nein</span></td>
+            </tr>
+            <tr>
+              <td>Paperless-ngx, Nextcloud / WebDAV &amp; Syncthing</td>
+              <td class="hl"><span class="yes">Nativ eingebaut</span></td>
+              <td><span class="no">Nein</span></td>
+              <td><span class="no">Nein</span></td>
+            </tr>
+            <tr>
+              <td>Stift-Notizbuch + Windows-App inklusive</td>
+              <td class="hl"><span class="yes">Ja</span></td>
+              <td>Nein</td>
+              <td>Nein</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <div class="label">Alltag &amp; Self-Hosting</div>
+        <h2>Schnell gescannt, sauber abgelegt, sofort wiedergefunden.</h2>
+        <ul class="plain">
+          <li><b>Start in 1 Sekunde:</b> Direkt per Quick-Settings-Kachel, Homescreen-Widget oder Teilen-Menü.</li>
+          <li><b>Saubere Seiten:</b> Automatische Kantenerkennung, Perspektivkorrektur und Schattenentfernung per ML Kit.</li>
+          <li><b>Rechnungen im Griff:</b> Erkennt Betrag, IBAN, Fälligkeitsdatum und SEPA-GiroCode-QR und erinnert rechtzeitig.</li>
+          <li><b>Power-User &amp; Datenschutz:</b> Nativer Upload zu <b>Paperless-ngx</b> (inkl. Tag-Matching), <b>Nextcloud/WebDAV</b>, Synology, Google Drive, OneDrive oder lokalem Ordner – auf Wunsch nur im WLAN.</li>
+          <li><b>Offline-WLAN-Transfer &amp; Sperre:</b> Dokumente ohne Cloud direkt an den PC übertragen + biometrische App-Sperre.</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="../assets/screen-bibliothek.jpg" alt="Paperbeaver Bibliothek mit synchronisierten Dokumenten und Ordnern" width="1280" height="800" loading="lazy">
+        <figcaption>Alle Scans und Notizbücher strukturiert in deiner eigenen Cloud – ohne Hersteller-Server.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="downloads">
+    <div class="wrap">
+      <div class="cta-box">
+        <div class="label">Jetzt laden</div>
+        <h2>Ohne Abo und ohne Konto loslegen</h2>
+        <p class="sub">Direkt als Android-APK installieren (Google Play folgt nach Abschluss des geschlossenen Tests) – plus optionale Windows-App für deine Notizbücher.</p>
+        <div class="actions">
+          <a class="button solid" data-dl="android" href="https://github.com/paulhoehne2006-a11y/paperbeaver-releases/releases">Android APK laden</a>
+          <a class="button line" data-dl="windows" href="https://github.com/paulhoehne2006-a11y/paperbeaver-releases/releases">Windows Installer laden</a>
+          <a class="button line" href="../">Zur Übersicht</a>
+        </div>
+        <p class="small">Aktuelle Versionen: Android <span data-ver="android">GitHub Release</span> · Windows <span data-ver="windows">GitHub Release</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="label">Häufige Fragen</div>
+      <h2>Kurz geklärt</h2>
+      <div class="faq">
+        <details><summary>Verlässt mein Scan jemals mein Handy?</summary><p>Nur wenn du selbst ein Upload-Ziel (z. B. Paperless-ngx, Nextcloud, Google Drive oder OneDrive) einrichtest. OCR und Rechnungserkennung laufen komplett offline.</p></details>
+        <details><summary>Funktioniert Paperbeaver mit Paperless-ngx über Tailscale oder lokales WLAN?</summary><p>Ja. Du trägst deine eigene Server-URL und dein API-Token ein (verschlüsselt im Android Keystore gespeichert) und kannst optional „Nur über WLAN hochladen“ aktivieren.</p></details>
+        <details><summary>Kann ich gescannte Arbeitsblätter direkt mit dem Stift beschriften?</summary><p>Ja – jeder Scan lässt sich mit einem Tipp als Notizbuch öffnen und am Tablet oder Windows-PC weiterbearbeiten. Mehr auf unserer <a href="../goodnotes-alternative/">GoodNotes-Alternative-Seite</a>.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Paperbeaver ist ein Projekt von Pablo Studios. © 2026 Paul Höhne (Pablo Studios). Alle Rechte vorbehalten.</p>
+    <nav aria-label="Links und Rechtliches">
+      <a href="../">Startseite</a>
+      <a href="../goodnotes-alternative/">GoodNotes-Alternative</a>
+      <a href="../en/free-pdf-scanner/" lang="en" hreflang="en">English</a>
+      <a href="../datenschutz.html">Datenschutz</a>
+      <a href="mailto:team.paperbeaver@gmail.com">Kontakt</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+fetch('https://api.github.com/repos/paulhoehne2006-a11y/paperbeaver-releases/releases?per_page=30')
+  .then(function (r) { return r.ok ? r.json() : []; })
+  .then(function (releases) {
+    function newest(ext) {
+      for (var i = 0; i < releases.length; i++) {
+        var rel = releases[i];
+        if (rel.draft || rel.prerelease) continue;
+        for (var j = 0; j < rel.assets.length; j++) {
+          if (rel.assets[j].name.toLowerCase().endsWith(ext)) return { rel: rel, file: rel.assets[j] };
+        }
+      }
+      return null;
+    }
+    [['android', '.apk'], ['windows', '.exe']].forEach(function (p) {
+      var hit = newest(p[1]);
+      if (!hit) return;
+      document.querySelectorAll('[data-dl="' + p[0] + '"]').forEach(function (a) { a.href = hit.file.browser_download_url; });
+      var v = document.querySelector('[data-ver="' + p[0] + '"]');
+      var ver = hit.rel.tag_name.replace(/^android-/, '').replace(/^v/, '');
+      if (v) v.textContent = ver + ' (' + Math.max(1, Math.round(hit.file.size / 1048576)) + ' MB)';
+    });
+  })
+  .catch(function () {});
+</script>
+</body>
+</html>

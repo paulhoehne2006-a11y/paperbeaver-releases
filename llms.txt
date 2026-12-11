@@ -24,5 +24,10 @@
 ## Pages
 - [Homepage (German)](https://paulhoehne2006-a11y.github.io/paperbeaver-releases/): Main German landing page with feature overview, FAQ, and direct download links.
 - [Homepage (English)](https://paulhoehne2006-a11y.github.io/paperbeaver-releases/en/): Full English landing page with feature overview, FAQ, and direct download links.
+- [GoodNotes Alternative (German)](https://paulhoehne2006-a11y.github.io/paperbeaver-releases/goodnotes-alternative/): Comparison of Paperbeaver vs. GoodNotes, Samsung Notes, and OneNote for Android tablets and Windows laptops.
+- [GoodNotes Alternative (English)](https://paulhoehne2006-a11y.github.io/paperbeaver-releases/en/goodnotes-alternative/): English comparison for students and stylus users pairing Android and Windows.
+- [Free PDF Scanner Without Subscription (German)](https://paulhoehne2006-a11y.github.io/paperbeaver-releases/pdf-scanner-ohne-abo/): Comparison of Paperbeaver vs. CamScanner and Adobe Scan covering local OCR, SEPA GiroCode, and Paperless-ngx/Nextcloud upload.
+- [Free PDF Scanner Without Subscription (English)](https://paulhoehne2006-a11y.github.io/paperbeaver-releases/en/free-pdf-scanner/): English comparison for privacy-focused scanning and self-hosting.
 - [Privacy Policy (DE & EN)](https://paulhoehne2006-a11y.github.io/paperbeaver-releases/datenschutz.html): Detailed data privacy disclosure explaining on-device processing and zero developer servers.
 - [GitHub Releases](https://github.com/paulhoehne2006-a11y/paperbeaver-releases/releases): Direct Android APK and Windows installer downloads.
+- [Instagram (@paperbeaver.app)](https://www.instagram.com/paperbeaver.app/): Official Paperbeaver Instagram account.
