@@ -20,6 +20,9 @@ body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Inter",sys
 img{display:block;max-width:100%;height:auto}
 a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;z-index:100;font-weight:600}
+.skip:focus{left:12px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
 h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:600;letter-spacing:-.015em;margin:0}
 p{margin:0 0 1em}
@@ -29,9 +32,11 @@ p{margin:0 0 1em}
 .top .wrap{display:flex;align-items:center;height:64px;gap:24px}
 .logo{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:650;font-size:1.05rem}
 .logo img{width:32px;height:32px;border-radius:8px}
-.top nav{margin-left:auto;display:flex;gap:26px;font-size:.95rem}
-.top nav a{color:var(--ink-2);text-decoration:none}
+.top nav{margin-left:auto;display:flex;align-items:center;gap:22px;font-size:.95rem}
+.top nav a{color:var(--ink-2);text-decoration:none;padding:10px 2px}
 .top nav a:hover{color:var(--ink);text-decoration:underline}
+.top nav a.lang{padding:6px 10px;border:1px solid var(--rule);border-radius:7px;font-size:.82rem;font-weight:600;color:var(--ink);min-height:36px;display:inline-flex;align-items:center}
+.top nav a.lang:hover{background:var(--paper-2);text-decoration:none}
 
 /* Einstieg: liniertes Papier mit Randlinie */
 .intro{position:relative;padding:72px 0 0;background-color:#fbf9f4;border-bottom:1px solid var(--rule);
@@ -66,6 +71,13 @@ h2{font-size:clamp(2rem,3.6vw,2.8rem);line-height:1.12;margin-bottom:18px}
 .item .no{font-family:"Fraunces",Georgia,serif;font-size:1.05rem;color:var(--wood);padding-top:3px}
 .item h3{font-size:1.35rem;margin-bottom:6px}
 .item p{color:var(--ink-2);margin:0}
+
+/* Einsatzbereiche */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.case{background:#fbf9f4;border:1px solid var(--rule);border-radius:12px;padding:28px 26px}
+.case .tag{font-size:.8rem;font-weight:600;color:var(--wood);text-transform:uppercase;letter-spacing:.04em;margin-bottom:10px}
+.case h3{font-size:1.28rem;margin-bottom:10px}
+.case p{color:var(--ink-2);margin:0;font-size:.96rem}
 
 /* Zwei Spalten mit Bild */
 .split{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center}
@@ -124,7 +136,7 @@ footer nav a{color:var(--ink-2)}
 .legal hr{border:0;border-top:1px solid var(--rule);margin:4rem 0}
 
 @media (max-width:900px){
-  .list,.split,.note{grid-template-columns:1fr}
+  .list,.split,.note,.cases{grid-template-columns:1fr}
   .split{gap:36px}
   .note{padding:32px 26px;gap:24px}
   .top nav a.opt{display:none}

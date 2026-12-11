@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paperbeaver: Free Document Scanner &amp; Stylus Notebook for Android and Windows</title>
+<meta name="description" content="Scan documents into searchable PDFs with on-device OCR and write in handwritten stylus notebooks on Android, then continue on Windows. Syncs via your own cloud. Free, no account, no ads.">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="canonical" href="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/en/">
+<link rel="alternate" hreflang="en" href="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/en/">
+<link rel="alternate" hreflang="de" href="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/">
+<link rel="alternate" hreflang="x-default" href="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/en/">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-64.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paperbeaver">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:title" content="Paperbeaver: Free Document Scanner &amp; Stylus Notebook for Android and Windows">
+<meta property="og:description" content="Scan, write with your pen, continue on your PC. Free, no account, no subscription, and no ads.">
+<meta property="og:image" content="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/assets/og-image.jpg">
+<meta property="og:image:alt" content="Paperbeaver document scanner and stylus notebook app for Android and Windows">
+<meta property="og:url" content="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/en/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paperbeaver: Free Document Scanner &amp; Stylus Notebook for Android and Windows">
+<meta name="twitter:description" content="Scan, write with your pen, continue on your PC. Free, no subscription, no ads.">
+<meta name="twitter:image" content="https://paulhoehne2006-a11y.github.io/paperbeaver-releases/assets/og-image.jpg">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Paperbeaver",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "Android 8.0+, Windows 10, Windows 11",
+      "description": "Free, privacy-first document scanner and handwritten stylus notebook app for Android and Windows with on-device OCR, invoice and SEPA GiroCode parsing, and sync via Google Drive, OneDrive, Nextcloud, WebDAV, or Paperless-ngx.",
+      "url": "https://paulhoehne2006-a11y.github.io/paperbeaver-releases/en/",
+      "image": "https://paulhoehne2006-a11y.github.io/paperbeaver-releases/assets/og-image.jpg",
+      "inLanguage": ["en", "de", "fr", "es", "it", "pt", "nl", "pl", "tr"],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Paul Höhne",
+        "email": "mailto:team.paperbeaver@gmail.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Pablo Studios",
+        "email": "mailto:team.paperbeaver@gmail.com"
+      },
+      "featureList": [
+        "ML Kit document scanner with automatic edge detection and shadow removal",
+        "On-device OCR turning every scan into a searchable PDF",
+        "Automatic invoice extraction (amount, IBAN, due date, SEPA GiroCode QR)",
+        "Handwriting notebooks with S Pen, Windows Ink, set square, layers, and lecture audio sync",
+        "Own-cloud sync via Google Drive, OneDrive, Nextcloud, WebDAV, and Paperless-ngx",
+        "Free with no account, no ads, and no subscription"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does Paperbeaver cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nothing. Both the Android and Windows apps are completely free, with no subscription, no ads, and no in-app purchases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a Paperbeaver account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You only connect a cloud account if you want to back up scans or sync notebooks to your PC, using an account you already have."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do notebooks sync between Android and Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Through your own cloud folder. Your phone saves notebooks in your chosen OneDrive, Google Drive, or Nextcloud folder, and the Windows app opens that same folder and merges changes page by page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do updates work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both the Windows app and the GitHub Android APK notify you when a new release is available. The Google Play version updates automatically through Google Play."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I report a bug or suggest a feature?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email team.paperbeaver@gmail.com. Paperbeaver is built by an independent solo developer and every message is read."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to main content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-android" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.5 19.4 6.4a.4.4 0 0 0-.7-.4L16.9 9.1A11 11 0 0 0 12 8a11 11 0 0 0-4.9 1.1L5.3 6a.4.4 0 0 0-.7.4l1.8 3.1A10.4 10.4 0 0 0 1 18h22a10.4 10.4 0 0 0-5.4-8.5ZM7 15.3a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0 2.2Zm10 0a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0 2.2Z"/></symbol>
+  <symbol id="i-windows" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.1 10.4 4v7.2H3V5.1Zm0 13.8 7.4 1.1v-7.1H3v6Zm8.2 1.2L21 21.5V13h-9.8v7.1Zm0-16.2v7.3H21V2.5l-9.8 1.4Z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./"><img src="../assets/icon-256.png" alt="">Paperbeaver</a>
+    <nav aria-label="Main navigation">
+      <a class="opt" href="#features">Features</a>
+      <a class="opt" href="#windows">Windows</a>
+      <a class="opt" href="../datenschutz.html#en">Privacy</a>
+      <a href="#download">Download</a>
+      <a class="lang" href="../" lang="de" hreflang="de" aria-label="Auf Deutsch wechseln">DE</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+  <div class="intro">
+    <div class="wrap">
+      <div class="text">
+        <div class="kicker">For Android and Windows · Free</div>
+        <h1>Scan, write with your pen, continue on your PC.</h1>
+        <p class="lead">Paperbeaver turns letters, bills, and worksheets into searchable PDFs and turns your Android phone or tablet into a stylus notebook. Your files stay on your device or in your own cloud.</p>
+        <div class="actions">
+          <a class="button solid" data-dl="android" href="https://github.com/paulhoehne2006-a11y/paperbeaver-releases/releases"><svg><use href="#i-android"/></svg>Download for Android</a>
+          <a class="button line" data-dl="windows" href="https://github.com/paulhoehne2006-a11y/paperbeaver-releases/releases/latest"><svg><use href="#i-windows"/></svg>Download for Windows</a>
+        </div>
+        <p class="small">No account, no ads, no subscription. Coming soon to Google Play — available now as an APK.</p>
+      </div>
+      <div class="shot">
+        <img class="beaver" src="../assets/mascot_wave.svg" alt="" width="160" height="160">
+        <div class="frame"><img src="../assets/screen-notizbuch.jpg" width="2560" height="1600" alt="A Paperbeaver for Windows notebook showing handwritten physics notes on lined paper"></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="label">Features</div>
+      <h2>What Paperbeaver does</h2>
+      <p class="sub">One app for two jobs that usually live in separate paid apps: digitizing paper and taking handwritten notes.</p>
+      <div class="list">
+        <div class="item"><span class="no">1</span><div><h3>Fast Scanning</h3><p>Automatic edge detection, cropping, and shadow removal. Multi-page PDFs in color or black and white, triggered from Quick Settings, a widget, or the share sheet.</p></div></div>
+        <div class="item"><span class="no">2</span><div><h3>On-Device OCR</h3><p>Every scan becomes a searchable PDF right on your phone. Title, category, and document date are suggested automatically.</p></div></div>
+        <div class="item"><span class="no">3</span><div><h3>Bills &amp; Invoices</h3><p>Amount, IBAN, and due date are extracted automatically, and SEPA GiroCode QR codes are read directly — with optional reminders until marked paid.</p></div></div>
+        <div class="item"><span class="no">4</span><div><h3>Stylus Notebooks</h3><p>Pressure-sensitive pen, highlighter, eraser, layers, shape snap, and a virtual set square. Blank, grid, lined, dotted, Cornell, coordinate, or music paper — plus direct PDF annotation.</p></div></div>
+        <div class="item"><span class="no">5</span><div><h3>Handwriting &amp; Audio</h3><p>Your handwriting is recognized and searchable. Record lecture audio while you write and jump straight back to any stroke.</p></div></div>
+        <div class="item"><span class="no">6</span><div><h3>Your Own Cloud</h3><p>Sync to Google Drive, OneDrive, Nextcloud, WebDAV, Paperless-ngx, or a local folder — Wi-Fi only if you prefer, plus offline local Wi-Fi transfer.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="windows">
+    <div class="wrap split">
+      <div>
+        <img class="side-beaver" src="../assets/mascot_pencil.svg" alt="" width="120" height="120">
+        <div class="label">Paperbeaver for Windows</div>
+        <h2>Keep writing on your laptop</h2>
+        <p class="sub">The native Windows companion opens the notebooks from the same cloud folder your phone uses. Write with Windows Ink, pen, mouse, or touchpad — changes merge back to your phone page by page.</p>
+        <ul class="plain">
+          <li><b>Folders, favorites, and 30-day trash</b> synced with your phone</li>
+          <li><b>Search</b> across titles, folders, and handwritten notes</li>
+          <li><b>Multi-tab &amp; split-screen</b> workspace for side-by-side notebooks</li>
+          <li><b>100% free</b> with built-in signed updates</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="../assets/screen-bibliothek.jpg" width="2560" height="1600" alt="The Paperbeaver for Windows library view with three notebooks and folders">
+        <figcaption>The Paperbeaver for Windows library with sample notebooks.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="use-cases">
+    <div class="wrap">
+      <div class="label">Use Cases</div>
+      <h2>Built for real workflows</h2>
+      <p class="sub">No subscription paywalls and no vendor lock-in — made for students, everyday paperwork, and self-hosters.</p>
+      <div class="cases">
+        <article class="case">
+          <div class="tag">Students &amp; Study</div>
+          <h3>Free GoodNotes alternative for Android &amp; Windows</h3>
+          <p>Scan handouts straight into a notebook, write with your S Pen during class while recording audio, and polish diagrams at home on your Windows laptop.</p>
+        </article>
+        <article class="case">
+          <div class="tag">Paperwork &amp; Bills</div>
+          <h3>Ad-free PDF scanner without subscriptions</h3>
+          <p>Replace bloated scanner apps with fast on-device OCR, automatic naming, invoice due-date reminders, and zero watermarks.</p>
+        </article>
+        <article class="case">
+          <div class="tag">Self-Hosting &amp; Archive</div>
+          <h3>Native Paperless-ngx &amp; Nextcloud client</h3>
+          <p>Background uploads via Paperless-ngx API (with auto-tagging), WebDAV, Nextcloud, Synology NAS, or a Syncthing folder — your data never touches a third-party server.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap">
+      <div class="note">
+        <div>
+          <div class="label">Privacy</div>
+          <h2>Your files stay yours</h2>
+          <p class="sub">Paperbeaver has no servers of its own and no user accounts. No ads and no analytics. Full details are in the <a href="../datenschutz.html#en">Privacy Policy</a>.</p>
+        </div>
+        <dl>
+          <dt>Where are my scans and notebooks stored?</dt>
+          <dd>On your device. If you connect a cloud service, they go directly into your own account or server.</dd>
+          <dt>What can the developer see?</dt>
+          <dd>Never your documents. Google Play only provides aggregated install and crash counts.</dd>
+          <dt>Does OCR run in the cloud?</dt>
+          <dd>No, it runs locally on your device. Google ML Kit only sends technical diagnostic metrics to Google, never your document content.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="label">Download</div>
+      <h2>Get Paperbeaver</h2>
+      <p class="sub">Installers come directly from this project's <a href="https://github.com/paulhoehne2006-a11y/paperbeaver-releases/releases">GitHub Releases</a>. Available in 9 languages.</p>
+      <table class="dl">
+        <thead><tr><th>Platform</th><th>Version</th><th>Requirements</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>Android</td><td class="muted" data-ver="android">latest version</td><td class="muted">Android 8.0+</td><td><a class="button solid" data-dl="android" href="https://github.com/paulhoehne2006-a11y/paperbeaver-releases/releases"><svg><use href="#i-android"/></svg>Download APK</a></td></tr>
+          <tr><td>Windows</td><td class="muted" data-ver="windows">latest version</td><td class="muted">Windows 10 or 11</td><td><a class="button solid" data-dl="windows" href="https://github.com/paulhoehne2006-a11y/paperbeaver-releases/releases/latest"><svg><use href="#i-windows"/></svg>Download Installer</a></td></tr>
+          <tr><td>Google Play</td><td class="muted">in closed testing</td><td class="muted">Android 8.0+</td><td class="muted">soon</td></tr>
+        </tbody>
+      </table>
+      <p class="small dl-hint">On Android, allow your browser once to install APKs when prompted. On Windows, SmartScreen may warn for new apps: click “More info” and then “Run anyway”.</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="label">FAQ</div>
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary>How much does Paperbeaver cost?</summary><p>Nothing. Both the Android and Windows apps are completely free, with no subscription, no ads, and no in-app purchases.</p></details>
+        <details><summary>Do I need a Paperbeaver account?</summary><p>No. You only connect a cloud account if you want to back up scans or sync notebooks to your PC, using an account you already have.</p></details>
+        <details><summary>How do notebooks sync between Android and Windows?</summary><p>Through your own cloud folder. Your phone saves notebooks in your chosen OneDrive, Google Drive, or Nextcloud folder, and the Windows app opens that same folder and merges changes page by page.</p></details>
+        <details><summary>How do updates work?</summary><p>Both the Windows app and the GitHub Android APK notify you when a new release is available. The Google Play version updates automatically through Google Play.</p></details>
+        <details><summary>Where can I report a bug or suggest a feature?</summary><p>Email <a href="mailto:team.paperbeaver@gmail.com">team.paperbeaver@gmail.com</a>. Paperbeaver is built by an independent solo developer and every message is read.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Paperbeaver is an independent project by Pablo Studios.</p>
+    <nav aria-label="Legal and contact">
+      <a href="../" lang="de" hreflang="de">Deutsch</a>
+      <a href="../datenschutz.html#en">Privacy Policy</a>
+      <a href="mailto:team.paperbeaver@gmail.com">Contact</a>
+      <a href="https://github.com/paulhoehne2006-a11y/paperbeaver-releases/releases">All releases</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+fetch('https://api.github.com/repos/paulhoehne2006-a11y/paperbeaver-releases/releases?per_page=30')
+  .then(function (r) { return r.ok ? r.json() : []; })
+  .then(function (releases) {
+    function newest(ext) {
+      for (var i = 0; i < releases.length; i++) {
+        var rel = releases[i];
+        if (rel.draft || rel.prerelease) continue;
+        for (var j = 0; j < rel.assets.length; j++) {
+          if (rel.assets[j].name.toLowerCase().endsWith(ext)) return { rel: rel, file: rel.assets[j] };
+        }
+      }
+      return null;
+    }
+    [['android', '.apk'], ['windows', '.exe']].forEach(function (p) {
+      var hit = newest(p[1]);
+      if (!hit) return;
+      document.querySelectorAll('[data-dl="' + p[0] + '"]').forEach(function (a) { a.href = hit.file.browser_download_url; });
+      var v = document.querySelector('[data-ver="' + p[0] + '"]');
+      var ver = hit.rel.tag_name.replace(/^android-/, '').replace(/^v/, '');
+      if (v) v.textContent = ver + ' · ' + Math.max(1, Math.round(hit.file.size / 1048576)) + ' MB';
+    });
+  })
+  .catch(function () {});
+</script>
+</body>
+</html>
