@@ -7,4 +7,4 @@ Die Quellcode-Repos sind privat. Releases legen die Workflows von Paperbeaver un
 
 ## Lizenz
 
-© 2026 Pablo Studios. Alle Rechte vorbehalten. Paperbeaver ist kostenlos nutzbar, aber kein Open Source. Weitergabe, Nachbau oder Veränderung der App, der Grafiken und der Webseite sind nicht erlaubt. Siehe [LICENSE](LICENSE).
+© 2026 Paul Höhne (Pablo Studios). Alle Rechte vorbehalten. Paperbeaver ist kostenlos nutzbar, aber kein Open Source. Weitergabe, Nachbau oder Veränderung der App, der Grafiken und der Webseite sind nicht erlaubt. Siehe [LICENSE](LICENSE).
