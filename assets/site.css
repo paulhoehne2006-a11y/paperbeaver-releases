@@ -173,3 +173,7 @@ table.cmp .no{color:#991b1b}
   table.dl td{border:0;padding:0}
   table.dl td:last-child{grid-column:2;grid-row:1/4;align-self:center}
 }
+.beta{margin-top:34px;max-width:720px;padding-top:22px;border-top:1px solid rgba(0,0,0,.12)}
+.beta h3{font-size:1.28rem;margin-bottom:8px}
+.beta ol{margin:10px 0 12px;padding-left:1.3em}
+.beta li{margin:6px 0}
