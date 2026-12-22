@@ -1,6 +1,6 @@
 # Paperbeaver
 
-> Paperbeaver is a free, privacy-first document scanner and handwritten notebook app for Android with a matching Windows companion app. No subscription, no ads, no proprietary cloud account — your PDFs and notebooks stay on your device or sync directly through your own cloud (Google Drive, OneDrive, Nextcloud / WebDAV, Paperless-ngx, or a local folder).
+> Paperbeaver is a free, privacy-first document scanner and handwritten notebook app for Android with a matching Windows companion app. No subscription, no ads, no proprietary cloud account — your PDFs and notebooks stay on your device or sync directly through your own cloud (notebooks: Google Drive or OneDrive; scan uploads also to Nextcloud / WebDAV, Paperless-ngx, or a local folder).
 
 ## Key Facts
 - **Developer:** Paul Höhne (Pablo Studios), independent solo developer
@@ -11,7 +11,7 @@
 
 ## What Makes Paperbeaver Distinct
 - **Scanner + Stylus Notebook in One App:** Combines ML Kit document scanning with a full-featured handwriting studio.
-- **Android to Windows Stylus Sync:** Take handwritten notes or annotate PDFs on an Android phone/tablet (including S Pen support) and continue seamlessly on a Windows laptop (Windows Ink, pen, mouse, or touchpad). Changes sync page-by-page via your own OneDrive, Google Drive, or Nextcloud folder.
+- **Android to Windows Stylus Sync:** Take handwritten notes or annotate PDFs on an Android phone/tablet (including S Pen support) and continue seamlessly on a Windows laptop (Windows Ink, pen, mouse, or touchpad). Changes sync page-by-page via your own Google Drive or OneDrive.
 - **On-Device OCR & Invoice Extraction:** Turns scans into searchable PDFs locally on the device; automatically suggests title, category, and date; reads amounts, IBAN, due dates, and European SEPA GiroCode (EPC QR) payment codes with due-date reminders.
 - **Student & Lecture Features:** Pressure-sensitive pens, highlighter, eraser, layers, shape recognition, virtual set square (Geodreieck), dark paper, 7 paper templates (blank, grid, lined, dotted, Cornell, coordinate, music), searchable handwriting, and lecture audio recording synced to strokes.
 - **Self-Hosting & Privacy Ready:** Native upload targets for Paperless-ngx (with auto-tagging), Nextcloud / WebDAV (Synology, QNAP, ownCloud), Google Drive, Microsoft OneDrive, local/Syncthing folders, plus offline Wi-Fi device-to-device transfer and biometric app lock.
