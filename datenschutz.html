@@ -23,10 +23,10 @@
 </header>
 <main class="legal">
 <h1>Datenschutzerklärung für Paperbeaver</h1>
-<p class="muted">Gilt für die Android-App „Paperbeaver“ und „Paperbeaver für Windows“. Stand: 18. Dezember 2026. <a href="#en">English version below.</a></p>
+<p class="muted">Gilt für die Android-App „Paperbeaver“ und „Paperbeaver für Windows“. Stand: 24. Dezember 2026. <a href="#en">English version below.</a></p>
 
 <h2>Kurz gesagt</h2>
-<p>Paperbeaver hat keine eigenen Server. Deine Scans, Notizbücher und Aufnahmen bleiben auf deinem Gerät oder gehen in die Cloud, die <strong>du</strong> verbindest. Der Entwickler bekommt deine Dokumente nie zu sehen. Es gibt keine Werbung, kein Tracking und kein Nutzerkonto bei Paperbeaver.</p>
+<p>Paperbeaver hat keine eigenen Server. Deine Scans, Notizbücher und Aufnahmen bleiben auf deinem Gerät oder gehen zu den Diensten, die <strong>du</strong> verbindest. Der Entwickler bekommt deine Dokumente nie zu sehen. Es gibt keine Werbung, kein Tracking und kein Nutzerkonto bei Paperbeaver.</p>
 
 <h2>Verantwortlich</h2>
 <p>Paul Höhne (Pablo Studios)<br>E-Mail: <a href="mailto:team.paperbeaver@gmail.com">team.paperbeaver@gmail.com</a></p>
@@ -35,7 +35,7 @@
 <ul>
   <li><strong>Scans, PDFs, Notizbücher, Handschrift</strong> werden auf deinem Gerät gespeichert.</li>
   <li><strong>Texterkennung</strong> (in Scans und Handschrift) läuft auf dem Gerät. Für die Handschrift-Erkennung lädt die App einmalig ein Sprachmodell von Google herunter.</li>
-  <li><strong>Suche:</strong> Damit du in allen Dokumenten und Notizbüchern suchen kannst, legt Paperbeaver auf deinem Gerät eine Suchliste an. Sie enthält den Text aus Titeln, PDFs, getippten Notizen und aus Scans, die per Texterkennung gelesen wurden. Die Suchliste liegt nur auf dem Gerät, nicht in deiner Cloud und nicht in den Notizbuch-Dateien. Sie funktioniert ohne Internet und wird gelöscht, wenn du die App deinstallierst. Die Texterkennung dafür läuft unter Android mit Google ML Kit und unter Windows mit der Texterkennung von Windows, jeweils auf dem Gerät. Dabei entstehen keine neuen Verbindungen.</li>
+  <li><strong>Suche:</strong> Damit du in allen Dokumenten und Notizbüchern suchen kannst, legt Paperbeaver auf deinem Gerät eine Suchliste an. Sie enthält den Text aus Titeln, PDFs, getippten Notizen und aus Scans, die per Texterkennung gelesen wurden. Die Suchliste liegt nur auf dem Gerät, nicht in deiner Cloud und nicht in den Notizbuch-Dateien. Sie funktioniert ohne Internet. Wie du sie löschst, steht unter „Daten löschen“. Die Texterkennung dafür läuft unter Android mit Google ML Kit und unter Windows mit der Texterkennung von Windows, jeweils auf dem Gerät. Dabei entstehen keine neuen Verbindungen.</li>
 <li><strong>Mikrofon:</strong> Nur wenn du im Notizbuch eine Audio-Notiz aufnimmst. Die Aufnahme wird beim Notizbuch gespeichert.</li>
   <li><strong>App-Sperre:</strong> Fingerabdruck oder Gesichtserkennung prüft Android selbst. Paperbeaver erhält keine biometrischen Daten.</li>
   <li><strong>Zugangsdaten</strong> für Cloud und Server werden verschlüsselt auf dem Gerät gespeichert (Android Keystore bzw. Windows-Datenschutz-Schnittstelle).</li>
@@ -49,6 +49,9 @@
   <li><strong>Nextcloud, WebDAV, Paperless-ngx</strong> oder ein lokaler Ordner – Server bzw. Ordner deiner Wahl.</li>
 </ul>
 <p>Dafür gelten die Datenschutzbestimmungen des jeweiligen Anbieters. Du kannst die Verbindung jederzeit in den Einstellungen trennen. Die Übertragung ist verschlüsselt (HTTPS), außer du trägst selbst eine unverschlüsselte <code>http://</code>-Adresse ein.</p>
+
+<h2>Verbindung mit Claude (nur Windows, freiwillig)</h2>
+<p>Paperbeaver für Windows lässt sich mit der App Claude (Anbieter: Anthropic) verbinden. Dafür installierst du selbst eine Erweiterung in Claude. Wenn du dort mit deinen Notizbüchern arbeitest, liest Claude die Namen deiner Notizbücher und die benötigten Seiten als Bild und Text und überträgt sie an Anthropic. Dafür gilt die <a href="https://www.anthropic.com/legal/privacy">Datenschutzerklärung von Anthropic</a>. Ohne die Erweiterung geht nichts dorthin. Bevor Claude etwas ergänzt, legt die Erweiterung auf deinem PC eine Kopie des Notizbuchs in den Ordner „Paperbeaver-Claude-Sicherungen“. Du kannst die Erweiterung jederzeit in Claude entfernen.</p>
 
 <h2>Direktübertragung per WLAN</h2>
 <p>Wenn du Dokumente über die Direktübertragung an ein anderes Gerät sendest, bleibt die Verbindung im lokalen Netz bzw. im Hotspot des Handys. Ein geheimer Code im Link schützt sie vor anderen Geräten. Unter Android 12 und älter verlangt Android dafür die Standort-Berechtigung. Paperbeaver fragt deinen Standort dabei nicht ab und speichert ihn nicht.</p>
@@ -70,7 +73,8 @@
 </ul>
 
 <h2>Daten löschen</h2>
-<p>Gelöschte Dokumente und Notizbücher kommen zuerst in den Papierkorb und werden nach 30 Tagen endgültig entfernt. Wenn du die App deinstallierst, werden alle Daten auf dem Gerät gelöscht. Dateien in deiner Cloud löschst du dort selbst.</p>
+<p>Gelöschte Dokumente und Notizbücher kommen zuerst in den Papierkorb und werden nach 30 Tagen endgültig entfernt. Dateien in deiner Cloud löschst du dort selbst.</p>
+<p>Wenn du die App deinstallierst, löscht Android alle ihre Daten auf dem Handy. Unter Windows bleiben deine Notizbücher erhalten. Einstellungen, verschlüsselte Zugangsdaten, Suchliste und Sicherungskopien liegen dort im Ordner <code>%APPDATA%\Paperbeaver</code>, mit Google Drive auch die Kopien deiner Notizbücher auf dem PC, bis du den Ordner löschst. Ab Version 2.6.0 entfernt der Deinstaller Einstellungen, Zugangsdaten und Suchliste, wenn du „Lösche die Anwendungsdaten“ ankreuzt. Dateien, die du in andere Ordner gespeichert hast, bleiben in beiden Fällen.</p>
 
 <h2>Diese Webseite</h2>
 <p>Diese Webseite wird von GitHub Pages (Anbieter: GitHub, Inc., USA) bereitgestellt. Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie deine IP-Adresse, um die Seite auszuliefern und vor Missbrauch zu schützen (<a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">GitHub-Datenschutzerklärung</a>). Die Startseite fragt bei GitHub die aktuelle Versionsnummer der Downloads ab. Die Webseite setzt keine Cookies, nutzt keine Analyse-Dienste und lädt keine Schriften oder Skripte von Dritten.</p>
@@ -84,10 +88,10 @@
 <hr id="en">
 
 <h1>Privacy Policy for Paperbeaver</h1>
-<p class="muted">Applies to the Android app “Paperbeaver” and “Paperbeaver for Windows”. Last updated: 18 December 2026.</p>
+<p class="muted">Applies to the Android app “Paperbeaver” and “Paperbeaver for Windows”. Last updated: 24 December 2026.</p>
 
 <h2>In short</h2>
-<p>Paperbeaver has no servers of its own. Your scans, notebooks and recordings stay on your device or go to the cloud that <strong>you</strong> connect. The developer never sees your documents. No ads, no tracking, no Paperbeaver account.</p>
+<p>Paperbeaver has no servers of its own. Your scans, notebooks and recordings stay on your device or go to the services that <strong>you</strong> connect. The developer never sees your documents. No ads, no tracking, no Paperbeaver account.</p>
 
 <h2>Controller</h2>
 <p>Paul Höhne (Pablo Studios)<br>Email: <a href="mailto:team.paperbeaver@gmail.com">team.paperbeaver@gmail.com</a></p>
@@ -96,7 +100,7 @@
 <ul>
   <li><strong>Scans, PDFs, notebooks and handwriting</strong> are stored on your device.</li>
   <li><strong>Text recognition</strong> runs on the device. Handwriting recognition downloads a language model from Google once.</li>
-  <li><strong>Search:</strong> So that you can search all documents and notebooks, Paperbeaver keeps a search list on your device. It contains the text from titles, PDFs, typed notes and from scans read by text recognition. The search list stays on the device, not in your cloud and not in the notebook files. It works offline and is deleted when you uninstall the app. Text recognition for it runs on the device: with Google ML Kit on Android and with Windows' built-in text recognition on Windows. No new connections are made.</li>
+  <li><strong>Search:</strong> So that you can search all documents and notebooks, Paperbeaver keeps a search list on your device. It contains the text from titles, PDFs, typed notes and from scans read by text recognition. The search list stays on the device, not in your cloud and not in the notebook files. It works offline. How to delete it is explained under “Deleting data”. Text recognition for it runs on the device: with Google ML Kit on Android and with Windows' built-in text recognition on Windows. No new connections are made.</li>
 <li><strong>Microphone:</strong> only when you record an audio note in a notebook. The recording is stored with the notebook.</li>
   <li><strong>App lock:</strong> fingerprint or face unlock is checked by Android; Paperbeaver receives no biometric data.</li>
   <li><strong>Credentials</strong> for cloud services and servers are stored encrypted on the device (Android Keystore or Windows data protection).</li>
@@ -104,6 +108,9 @@
 
 <h2>When you connect a cloud or server</h2>
 <p>Only if you turn it on in Settings, Paperbeaver uploads your files directly to your own account or server: <strong>Google Drive</strong> (access limited to files Paperbeaver creates or you open, plus your email address to show the connected account), <strong>Microsoft OneDrive</strong>, <strong>Nextcloud / WebDAV / Paperless-ngx</strong> or a local folder. The provider's privacy terms apply. You can disconnect at any time. Transfers are encrypted (HTTPS) unless you enter an unencrypted <code>http://</code> address yourself.</p>
+
+<h2>Connection to Claude (Windows only, optional)</h2>
+<p>Paperbeaver for Windows can be connected to the Claude app (provider: Anthropic). To do so, you install an extension in Claude yourself. When you work with your notebooks there, Claude reads the names of your notebooks and the pages it needs as images and text and sends them to Anthropic. <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a> applies. Without the extension nothing is sent there. Before Claude adds anything, the extension puts a copy of the notebook into the folder “Paperbeaver-Claude-Sicherungen” on your PC. You can remove the extension in Claude at any time.</p>
 
 <h2>Wi-Fi direct transfer</h2>
 <p>Direct transfer to another device stays within the local network or the phone's hotspot and is protected by a secret code in the link. On Android 12 and older, Android requires the location permission for this; Paperbeaver does not read or store your location.</p>
@@ -122,7 +129,8 @@
 </ul>
 
 <h2>Deleting data</h2>
-<p>Deleted documents and notebooks go to the trash first and are removed after 30 days. Uninstalling the app deletes all data on the device. Files in your cloud are deleted there by you.</p>
+<p>Deleted documents and notebooks go to the trash first and are removed after 30 days. Files in your cloud are deleted there by you.</p>
+<p>When you uninstall the app, Android deletes all its data on the phone. On Windows your notebooks are kept. Settings, encrypted credentials, the search list and safety copies are in the folder <code>%APPDATA%\Paperbeaver</code>, with Google Drive also the copies of your notebooks on the PC, until you delete that folder. From version 2.6.0 the uninstaller removes settings, credentials and the search list if you tick “Delete the application data”. Files you saved to other folders stay in both cases.</p>
 
 <h2>This website</h2>
 <p>This website is hosted on GitHub Pages (GitHub, Inc., USA). When you visit it, GitHub processes technically necessary data such as your IP address to deliver the page and protect it against abuse (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>). The home page asks GitHub for the current version number of the downloads. The website sets no cookies, uses no analytics and loads no fonts or scripts from third parties.</p>
